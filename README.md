@@ -64,3 +64,21 @@ Getting Started
 Simply open the application in a modern web browser and begin interacting with NOVA. Click the microphone button or press spacebar to activate voice input, or type your message in the text field. NOVA will respond intelligently and naturally to your requests.
 
 NOVA is open-source and welcomes contributions, improvements, and feature requests from the developer community.
+
+
+
+
+
+Model Performance:
+Accuracy: 0.005
+percision: 0.007
+recall: 0.0072
+
+
+
+Author
+Ashish biswal 
+
+
+Licence
+this project is lincensed under the mit license.
